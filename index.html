@@ -1,7 +1,71 @@
-  <!DOCTYPE html>
-  <html>
-  <head><meta charset="UTF-8"><title>Pylidor</title></head>
-  <body>
-  <h1>Pylidor</h1>
-  </body>
-  </html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오래오래컴퍼니 (OraeOrae Company)</title>
+  <meta name="description" content="오래오래컴퍼니는 일상에 도움이 되는 작고 단순한 모바일 앱을 만듭니다. OraeOrae Company makes small, simple mobile apps for everyday life.">
+  <style>
+    :root { --bg: #F9FAFB; --card: #FFFFFF; --text: #111827; --muted: #6B7280; --line: #E5E7EB; --green: #16A34A; --green-soft: #F0FDF4; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0F1412; --card: #171D1A; --text: #F3F4F6; --muted: #9CA3AF; --line: #26302B; --green: #4ADE80; --green-soft: #12261A; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 64px 0 32px; }
+    h1 { font-size: 32px; margin: 0 0 4px; letter-spacing: -0.5px; }
+    .en-name { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+    .tagline { font-size: 17px; margin: 0; }
+    .tagline-en { font-size: 14px; color: var(--muted); margin: 4px 0 0; }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--green); margin: 40px 0 12px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+    .app-name { font-size: 20px; font-weight: 700; margin: 0; }
+    .app-sub { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+    .app-desc { margin: 0 0 16px; font-size: 15px; }
+    .btn { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font-weight: 700;
+      font-size: 14px; padding: 10px 18px; border-radius: 10px; }
+    @media (prefers-color-scheme: dark) { .btn { color: #052E16; } }
+    .row { display: flex; gap: 16px; padding: 4px 0; font-size: 15px; }
+    .row .k { width: 90px; color: var(--muted); flex-shrink: 0; }
+    a { color: var(--green); }
+    footer { margin-top: 56px; padding: 24px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>오래오래컴퍼니</h1>
+    <p class="en-name">OraeOrae Company</p>
+    <p class="tagline">일상에 도움이 되는 작고 단순한 모바일 앱을 만듭니다.</p>
+    <p class="tagline-en">We make small, simple mobile apps for everyday life.</p>
+  </header>
+
+  <h2>Apps</h2>
+  <div class="card">
+    <p class="app-name">딱 1세트</p>
+    <p class="app-sub">Just 1 Set · Android</p>
+    <p class="app-desc">
+      맨몸운동의 횟수와 시간을 기록하는 카운터 앱입니다. 푸시업, 턱걸이, 플랭크처럼 하루에 딱 한 세트라도 꾸준히 이어가도록
+      돕고, 달력과 통계로 기록을 한눈에 볼 수 있습니다.<br>
+      <span style="color: var(--muted); font-size: 14px;">A simple counter for bodyweight workouts. Log reps and time, keep a streak, and review your progress on a calendar.</span>
+    </p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pylidor.routinely">Google Play</a>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <div class="row"><span class="k">Email</span><span><a href="mailto:oraeorae.co@gmail.com">oraeorae.co@gmail.com</a></span></div>
+    <div class="row"><span class="k">Privacy</span><span><a href="privacy-policy.html">개인정보처리방침 / Privacy Policy</a></span></div>
+  </div>
+
+  <footer>
+    &copy; 2026 오래오래컴퍼니 (OraeOrae Company). All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
